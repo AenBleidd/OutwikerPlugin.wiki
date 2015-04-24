@@ -12,7 +12,7 @@ This plugin is designed to reach two main goals:
 
 Automatic page renaming based on page's first line is performed in next cases:
 
-* Option **Automatically rename all pages according to their first line**" is on. In this case all pages will be renamed automatically
+* Option "**Automatically rename all pages according to their first line**" is on. In this case all pages will be renamed automatically
 * Page content has service command **(:autorename:)**. In this case the page will be renamed only if page's content has this service command. To add this service command inside the page content in the wiki edit mode user can chose menu command **Wiki -> AutoRenamer -> Insert AutoRename (:autorename:) command**.
 
 User should remember that page name will not be 100% same as page's first line because page's file is also renamed in the file system and it shouldn't content some symbols. These symbols wiil be deleted from page's name. Also user should remember that after manual page rename it's name will be automatically renamed again if one of the options above is active.
